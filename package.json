@@ -1,0 +1,21 @@
+{
+  "name": "mandatepay-hsk",
+  "version": "1.0.0",
+  "description": "MandatePay — HSP-style agent-to-agent payment mandates settled on HSK Chain. HSK Chain Horizon Hackathon, Track 2: Agent Payments & A2A Settlement.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "demo": "node agent/demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.28"
+  },
+  "private": true,
+  "type": "module"
+}
